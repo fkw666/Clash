@@ -1,8 +1,8 @@
 # NAME: 深巷有喵的「Proxy」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Clash
-# UPDATED: 2026.12.17 10:07:18
-# TOTAL: 7026
+# UPDATED: 2026.12.18 09:17:32
+# TOTAL: 7025
 
 payload:
   # ======= 手动维护规则 ========
@@ -49,7 +49,6 @@ payload:
   - DOMAIN-KEYWORD,github
 
   # ======= Telegram ========
-  - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - DOMAIN-SUFFIX,t.me
   - DOMAIN-SUFFIX,tx.me
   - DOMAIN-SUFFIX,tg.dev
