@@ -1,8 +1,8 @@
 # NAME: 深巷有喵的「China」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Clash
-# UPDATED: 2026.12.19 09:05:13
-# TOTAL: 108302
+# UPDATED: 2026.12.20 08:36:33
+# TOTAL: 108303
 
 payload:
   # ======= 手动维护规则 ========
@@ -33103,6 +33103,7 @@ payload:
   - +.flash8.net
   - +.flash8f.com
   - +.flashcat.cloud
+  - +.flashduty.com
   - +.flashgame163.com
   - +.flashgene.com
   - +.flashkrypton.com
